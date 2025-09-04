@@ -2,7 +2,6 @@
 # Setup & Run
 1. Clone the repo:
 git clone https://github.com/korupolujayanth2004/22L31A4325.git
-cd 22L31A4325
 
 2. Install dependencies:
 pip install fastapi uvicorn httpx pydantic
